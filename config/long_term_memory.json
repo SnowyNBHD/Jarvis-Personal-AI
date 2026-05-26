@@ -1,0 +1,20 @@
+{
+  "user_info": {
+    "name": "",
+    "Age": "",
+    "location": "",
+    "last name": ""
+  },
+  "facts": [
+    "",
+    "",
+    ""
+  ],
+  "preferences": {
+    "food": "",
+    "drink": "",
+    "games": "",
+    "show": ""
+  },
+  "last_updated": ""
+}

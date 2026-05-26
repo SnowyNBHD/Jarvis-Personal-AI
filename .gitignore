@@ -1,0 +1,69 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model/data/output folders
+lora_output/
+my_jarvis_model/
+vector_db/
+coqui/
+wandb/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment variables and secrets
+.env
+*.env
+
+# Environment variables and secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+# Ignore Spotify credentials if present
+spotify_token.json
+spotify_credentials.json
+.vscode/
+# Ignore instance/runtime files
+instance/
+
+# Compiled model weights/checkpoints (unless you want to share them)
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Ignore test outputs and examples
+examples/
+# Misc
+# Ignore help and debug files
+help.py
+*.sqlite
+# Ignore coverage and test reports
+.coverage
+*.db
+*.bak
+# README and requirements should NOT be ignored!
+!README.md
+!requirements.txt
+*.swp
+
+# Windows executables and help files (if not needed for code)
+NirCmd.chm
+nircmd.exe
+nircmdc.exe
